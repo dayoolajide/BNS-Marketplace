@@ -1,0 +1,11 @@
+[project]
+name = "bitcoin-name-service"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.BNS]
+path = "contracts/BNS.clar"
+depends_on = []
